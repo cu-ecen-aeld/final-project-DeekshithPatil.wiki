@@ -14,7 +14,7 @@ The video demonstrates:
 My most difficult challenge when implementing this project were:
 * Adding Wifi support to RPi on buildroot
 * Adding X11 desktop environment for RPi on buildroot
-* Building a GUI application using Ligtk3
+* Programming a GUI application using Ligtk3
 
 ## Lessons Learned
 The most important topics I learned from this project were:
